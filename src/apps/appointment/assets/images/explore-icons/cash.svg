@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" id="cash" enable-background="new 0 0 128 128" version="1.1" viewBox="0 0 128 128">
+  <path fill="#C1C1C0" d="M102.3,29.8L99.4,29c-24.6-8.8-51.7-9-76.1,1h0c-4.3,1-7.2,5.6-7.2,10.2V68h94V40.4  C110,35.7,106.8,31.4,102.3,29.8z"></path>
+  <path fill="none" stroke="#3D3D3D" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M102.3,29.8L99.4,29  c-24.6-8.8-51.7-9-76.1,1h0c-4.3,1-7.2,5.6-7.2,10.2V68h94V40.4C110,35.7,106.8,31.4,102.3,29.8z"></path>
+  <path fill="#C1C1C0" d="M105.5,29.8l-2.8-0.9c-24.6-8.8-51.6-9-76,1h-0.2c-4.3,1-7.4,5.6-7.4,10.2V68h94V40.4  C113,35.7,110,31.4,105.5,29.8z"></path>
+  <rect width="60" height="32" x="26" y="46" fill="#DD3B86"></rect>
+  <rect width="60" height="32" x="26" y="46" fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2"></rect>
+  <rect width="60" height="32" x="26" y="50" fill="#DD3B86"></rect>
+  <rect width="60" height="32" x="26" y="50" fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2"></rect>
+  <rect width="60" height="32" x="26" y="55" fill="#DD3B86"></rect>
+  <rect width="50" height="22" x="31" y="60" fill="#FFF"></rect>
+  <rect width="60" height="32" x="26" y="55" fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2"></rect>
+  <path fill="#DD3B86" d="M73.3 82c0-4.2 3.7-7.7 7.7-7.7v8L73.3 82zM38.7 59.9c0 4.2-3.7 7.7-7.7 7.7v-8L38.7 59.9zM31 74.7c4 0 7.8 3.3 7.8 7.3H31V74.7z"></path>
+  <path fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2" d="M31.2 74.7c4.2 0 7.7 3.4 7.7 7.7M31.2 67.5c4.2 0 7.7-3.4 7.7-7.7"></path>
+  <path fill="#DD3B86" d="M81,67.2c-4,0-7.6-3.2-7.6-7.2H81V67.2z"></path>
+  <rect width="50" height="22" x="31" y="60" fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2"></rect>
+  <path fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2" d="M81 67.2c-4.2 0-7.7-3.4-7.7-7.7M81 74.4c-4.2 0-7.7 3.4-7.7 7.7"></path>
+  <circle cx="55.9" cy="70.9" r="9" fill="#DD3B86"></circle>
+  <circle cx="55.9" cy="70.9" r="9" fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2"></circle>
+  <path fill="#E2E2E2" d="M110,68H16v38.3c0,2.5,2.1,4.7,4.6,4.7H105c2.5,0,5-2.2,5-4.7V68z"></path>
+  <path fill="none" stroke="#3D3D3D" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M110,68H16v38.3  c0,2.5,2.1,4.7,4.6,4.7H105c2.5,0,5-2.2,5-4.7V68z"></path>
+  <path fill="#E2E2E2" d="M113,68H19v38.3c0,2.5,2.5,4.7,5,4.7h84.4c2.5,0,4.6-2.2,4.6-4.7V68z"></path>
+  <path fill="#DD3B86" d="M48.2,73H32.8c-1.1,0-1.8,1.1-1.8,2.2v8.3l19,5.7v-14C50,74.1,49.3,73,48.2,73z"></path>
+  <path fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2" d="M50,89V75.2c0-1.1-0.7-2.2-1.8-2.2H32.8  c-1.1,0-1.8,1.1-1.8,2.2V83"></path>
+  <path fill="#E875AE" d="M85.2,73h15.5c1.1,0,2.3,1.1,2.3,2.2v8.3l-20,5.7v-14C83,74.1,84.1,73,85.2,73z"></path>
+  <path fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2" d="M83,89V75.2c0-1.1,1.1-2.2,2.2-2.2h15.5  c1.1,0,2.3,1.1,2.3,2.2V83"></path>
+  <polygon fill="#3D3D3D" points="40 86.9 34 84.6 34 73 40 73"></polygon>
+  <path fill="none" stroke="#3D3D3D" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M113,68H19v38.3  c0,2.5,2.5,4.7,5,4.7h84.4c2.5,0,4.6-2.2,4.6-4.7V68z"></path>
+  <path fill="#FFF" d="M58.8,73h15.5c1.1,0,1.8,1.1,1.8,2.2V90H57V75.2C57,74.1,57.7,73,58.8,73z"></path>
+  <path fill="#E875AE" d="M66.8,78.9c-5.3,0-9.6,4.1-9.6,9.4c0,0.6,0.1,1.7,0.2,1.7h18.7c0.1,0,0.2-1,0.2-1.7  C76.4,83,72.1,78.9,66.8,78.9z"></path>
+  <path fill="#DD3B86" d="M75.6,90c-1.5-3-4.8-5.7-8.7-5.7c-3.9,0-7.3,2.7-8.7,5.7H75.6z"></path>
+  <path fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2" d="M57,90V75.2c0-1.1,0.7-2.2,1.8-2.2h15.5  c1.1,0,1.8,1.1,1.8,2.2V90"></path>
+  <path fill="none" stroke="#3D3D3D" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="m105.5 29.8-2.8-.9c-24.6-8.8-51.6-9-76 1h-.2c-4.3 1-7.4 5.6-7.4 10.2V68h94V40.4C113 35.7 110 31.4 105.5 29.8zM25.7 82.2c0 0 20 8.7 41.6 8.7s39.9-8.7 39.9-8.7"></path>
+  <circle cx="66.8" cy="103.4" r="3.4" fill="none" stroke="#3D3D3D" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2"></circle>
+  <circle cx="66.8" cy="103.4" r="1.3" fill="#3D3D3D"></circle>
+  <polygon fill="#FFF" points="56.4 27 66.8 19.3 77.1 27"></polygon>
+  <polygon fill="none" stroke="#3D3D3D" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" points="56.4 27 66.8 19.3 77.1 27"></polygon>
+  <polygon fill="#FFF" points="107 68 86 68 86 49.3 89.4 51.6 93.1 49.3 96.7 51.6 100.4 49.3 104 51.6 107 50.4"></polygon>
+  <polygon fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2" points="107 68 86 68 86 49.3 89.4 51.6 93.1 49.3 96.7 51.6 100.4 49.3 104 51.6 107 50.4"></polygon>
+  <line x1="90" x2="103" y1="57" y2="57" fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2"></line>
+  <line x1="90" x2="103" y1="61" y2="61" fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2"></line>
+  <line x1="90" x2="97" y1="64" y2="64" fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2"></line>
+  <circle cx="66.8" cy="19.1" r="3.4" fill="#FFF"></circle>
+  <circle cx="66.8" cy="19.1" r="3.4" fill="none" stroke="#3D3D3D" stroke-miterlimit="10" stroke-width="2"></circle>
+  <line x1="53" x2="53" y1="90" y2="104" fill="none" stroke="#3D3D3D" stroke-dasharray="6 2" stroke-miterlimit="10" stroke-width="2"></line>
+  <line x1="80" x2="80" y1="90" y2="104" fill="none" stroke="#3D3D3D" stroke-dasharray="6 2" stroke-miterlimit="10" stroke-width="2"></line>
+</svg>

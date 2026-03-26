@@ -1,0 +1,25 @@
+export enum AbilityActionEnum {
+  REPAIR_REMINDER = 'repair_reminder',
+  LOYALTY_SERVICE = 'loyalty_service',
+  SURVEY_SERVICE = 'survey_service',
+  ACCOUNTANT_SERVICE = 'accountant_service',
+}
+export enum SMSPatternGroupKeyEnum {
+  AppointmentWithService = 'appointment_with_service_sms_pattern',
+  AppointmentWithServiceWithVisitCard = 'appointment_with_service_sms_pattern_visit_card',
+  AppointmentWithoutService = 'appointment_without_service_sms_pattern',
+  AppointmentWithoutServiceWithVisitCard = 'appointment_without_service_sms_pattern_visit_card',
+  ChangeAppointment = 'change_appointment_sms_pattern',
+  ChangeAppointmentWithVisitCard = 'change_appointment_sms_pattern_visit_card',
+  GroupDiscountAmount = 'group_discount_sms_pattern_amount',
+  GroupDiscountPercent = 'group_discount_sms_pattern_percentage',
+  Loyalty = 'loyalty_sms_pattern',
+  Reminder = 'reminder_sms_pattern',
+  ReminderWithVisitCard = 'reminder_sms_pattern_visit_card',
+  RepairDiscountAmount = 'repair_discount_sms_pattern_amount',
+  RepairDiscountPercent = 'repair_discount_sms_pattern_percentage',
+  Repair = 'repair_sms_pattern',
+  RepairWithVisitCard = 'repair_sms_pattern_visit_card',
+  ReservedAppointment = 'reserved_sms_pattern',
+  Welcome = 'welcome_sms_pattern',
+}

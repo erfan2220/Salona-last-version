@@ -1,0 +1,12 @@
+.report_calendar_wrapper {
+  .rmdp-wrapper {
+    z-index: 40 !important;
+    border-radius: 0.75rem !important;
+    .rmdp-week {
+      @apply gap-5;
+      .rmdp-week-day {
+        @apply text-xs;
+      }
+    }
+  }
+}

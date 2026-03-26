@@ -1,0 +1,18 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./src/*"],
+      "@package.json": ["./package.json"],
+      "@appointment/*": ["./src/apps/appointment/*"],
+      "@card/*": ["./src/apps/card/*"],
+      "@new-ui/*": ["./src/apps/new-ui/*"],
+      "@new-ui-card/*": ["./src/apps/new-ui-card/*"],
+    }
+  }
+}

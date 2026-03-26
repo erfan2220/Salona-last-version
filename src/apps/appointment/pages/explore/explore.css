@@ -1,0 +1,10 @@
+.explore-page-wrapper {
+  .swiper-button-next,
+  .swiper-button-prev {
+    --swiper-navigation-size: 20px;
+    @apply hidden md:flex bg-primary/80 shadow-xl border border-primary size-12 rounded-full text-white text-lg;
+  }
+  .swiper-button-disabled {
+    @apply hidden;
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" enable-background="new 0 0 64 64" viewBox="0 0 64 64" id="diamond-stand">
+  <rect width="44" height="13.99" x="10" y="49.51" fill="#773E3E"></rect>
+  <path fill="#E6E9ED" d="M52,0.5H12c-0.55,0-1,0.449-1,1v41h42v-41C53,0.949,52.55,0.5,52,0.5z"></path>
+  <polygon fill="#4A89DC" points="47 20.51 40 27.98 32.01 36.49 36.99 20.51 37 20.51"></polygon>
+  <path fill="#656D78" d="M32.01,36.5H40h7c1.1,0,2,0.9,2,2v4H15v-4c0-1.1,0.9-2,2-2h7h8H32.01z"></path>
+  <polygon fill="#4A89DC" points="42 13.49 37 20.49 32 13.49"></polygon>
+  <polygon fill="#4A89DC" points="32.01 36.49 32.01 36.5 32 36.5 24 27.98 17 20.51 17.01 20.51 27 20.51 27.01 20.51"></polygon>
+  <polygon fill="#4A89DC" points="32 13.49 27 20.49 22 13.49"></polygon>
+  <path fill="#965353" d="M48,42.5c0.55,0,1.45,0,2,0h2c0.55,0,1.45,0,2,0h1c0.55,0,1,0.449,1,1v2c0,0.551-0.45,1-1,1H9
+			c-0.55,0-1-0.449-1-1v-2c0-0.551,0.45-1,1-1h1c0.55,0,1.45,0,2,0h2c0.55,0,1.45,0,2,0H48z"></path>
+  <polygon fill="#87BCF4" points="37 20.49 37 20.51 36.99 20.51 27.01 20.51 27 20.51 27 20.49 32 13.49"></polygon>
+  <polygon fill="#5D9CEC" points="36.99 20.51 32.01 36.49 27.01 20.51"></polygon>
+  <polygon fill="#545C66" points="40 27.98 40 36.5 32.01 36.5 32.01 36.49"></polygon>
+  <polygon fill="#5D9CEC" points="27 20.49 27 20.51 17.01 20.51 17.01 20.49 22 13.49"></polygon>
+  <path fill="#FFCE54" d="M45,54.5c0.55,0,1,0.451,1,1v2c0,0.551-0.45,1-1,1H19c-0.55,0-1-0.449-1-1v-2c0-0.549,0.45-1,1-1H45z"></path>
+  <path fill="#844747" d="M9,46.51v2c0,0.551,0.45,1,1,1h44c0.55,0,1-0.449,1-1v-2H9z"></path>
+  <polygon fill="#5D9CEC" points="47 20.49 47 20.51 37 20.51 37 20.49 42 13.49"></polygon>
+  <polygon fill="#545C66" points="24 27.98 32 36.5 24 36.5"></polygon>
+</svg>

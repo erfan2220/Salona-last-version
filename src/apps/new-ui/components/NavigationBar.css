@@ -1,0 +1,50 @@
+@property --p {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+
+.inner_cerve {
+  --r: 40px; /* control the rounded part */
+  --s: 50px; /* control the size of the cut */
+  --a: 34deg; /* control the depth of the curvature */
+  --p: 50%; /* control the position */
+
+  aspect-ratio: 3/2;
+  background: white;
+  border-radius: var(--r);
+  --_m: var(--r), #000 calc(100% - 1px), #0000;
+  --_d: (var(--s) + var(--r)) * cos(var(--a));
+  mask: radial-gradient(var(--r) at calc(var(--p) + var(--_d)) var(--_m)),
+    radial-gradient(var(--r) at calc(var(--p) - var(--_d)) var(--_m)),
+    radial-gradient(
+        var(--s) at var(--p) calc(-1 * sin(var(--a)) * var(--s)),
+        #0000 100%,
+        #000 calc(100% + 1px)
+      )
+      0 calc(var(--r) * (1 - sin(var(--a)))) no-repeat,
+    linear-gradient(
+      90deg,
+      #000 calc(var(--p) - var(--_d)),
+      #0000 0 calc(var(--p) + var(--_d)),
+      #000 0
+    );
+  transition: --p 0.1s ease;
+}
+.inner_cerve.first {
+  --p: 15%;
+}
+.inner_cerve.second {
+  --p: 32.5%;
+}
+.inner_cerve.third {
+  --p: 67%;
+}
+.inner_cerve.forth {
+  --p: 85%;
+}
+
+.shadow-container {
+  display: inline-block;
+  filter: drop-shadow(0px 0px 3px black);
+}

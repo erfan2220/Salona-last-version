@@ -1,0 +1,18 @@
+<svg width="184" height="197" viewBox="0 0 184 197" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="path-1-inside-1_1425_20908" fill="white">
+<rect x="0.453125" y="34.9766" width="140.286" height="161.869" rx="4" transform="rotate(-10 0.453125 34.9766)"/>
+</mask>
+<rect x="0.453125" y="34.9766" width="140.286" height="161.869" rx="4" transform="rotate(-10 0.453125 34.9766)" stroke="black" stroke-opacity="0.1" stroke-width="16" mask="url(#path-1-inside-1_1425_20908)"/>
+<mask id="path-2-inside-2_1425_20908" fill="white">
+<rect x="44" width="140" height="163" rx="4"/>
+</mask>
+<rect x="44" width="140" height="163" rx="4" fill="white" stroke="black" stroke-opacity="0.1" stroke-width="16" mask="url(#path-2-inside-2_1425_20908)"/>
+<rect x="94" y="28" width="40" height="40" rx="20" fill="white"/>
+<rect x="98" y="32" width="32" height="32" rx="16" stroke="black" stroke-opacity="0.1" stroke-width="8"/>
+<path d="M84 84H104" stroke="black" stroke-opacity="0.1" stroke-width="8" stroke-linecap="round"/>
+<path d="M124 84H144" stroke="black" stroke-opacity="0.1" stroke-width="8" stroke-linecap="round"/>
+<path d="M84 105H104" stroke="black" stroke-opacity="0.1" stroke-width="8" stroke-linecap="round"/>
+<path d="M84 126H104" stroke="black" stroke-opacity="0.1" stroke-width="8" stroke-linecap="round"/>
+<path d="M124 105H144" stroke="black" stroke-opacity="0.1" stroke-width="8" stroke-linecap="round"/>
+<path d="M124 126H144" stroke="black" stroke-opacity="0.1" stroke-width="8" stroke-linecap="round"/>
+</svg>

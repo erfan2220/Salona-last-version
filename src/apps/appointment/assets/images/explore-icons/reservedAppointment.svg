@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" id="interview-date">
+  <rect width="460" height="454" x="26" y="50.5" fill="#f7f7f7" rx="30"></rect>
+  <path fill="#f66" d="M456 50.5H56a30 30 0 0 0-30 30v79h460v-79a30 30 0 0 0-30-30Z"></path>
+  <rect width="55" height="55" x="71" y="204.5" fill="#dedede" rx="10"></rect>
+  <rect width="55" height="55" x="171" y="204.5" fill="#dedede" rx="10"></rect>
+  <rect width="55" height="55" x="271" y="204.5" fill="#dedede" rx="10"></rect>
+  <rect width="55" height="55" x="371" y="204.5" fill="#dedede" rx="10"></rect>
+  <rect width="55" height="55" x="71" y="304.5" fill="#dedede" rx="10"></rect>
+  <rect width="55" height="55" x="171" y="304.5" fill="#dedede" rx="10"></rect>
+  <path fill="#63ea86" d="M287.89 367.78a7.49 7.49 0 0 1-5.3-2.19l-17.68-17.68a7.5 7.5 0 0 1 10.61-10.61L287 348.75 320.7 302a7.5 7.5 0 0 1 12.17 8.78L294 364.67a7.5 7.5 0 0 1-5.49 3.09c-.22.02-.42.02-.62.02Z"></path>
+  <rect width="55" height="55" x="371" y="304.5" fill="#dedede" rx="10"></rect>
+  <rect width="55" height="55" x="71" y="404.5" fill="#dedede" rx="10"></rect>
+  <rect width="55" height="55" x="171" y="404.5" fill="#dedede" rx="10"></rect>
+  <rect width="55" height="55" x="271" y="404.5" fill="#dedede" rx="10"></rect>
+  <rect width="55" height="55" x="371" y="404.5" fill="#dedede" rx="10"></rect>
+  <path fill="#cecece" d="M399.16 504.5v-56.84a30 30 0 0 1 30-30H486Z"></path>
+  <path fill="#ff4e4e" d="M113 91.5A25.5 25.5 0 0 0 138.46 66V50.5h-51V66A25.5 25.5 0 0 0 113 91.5Z"></path>
+  <rect width="51" height="84" x="72.46" y="7.5" fill="#eee" rx="25.5"></rect>
+  <path fill="#ff4e4e" d="M429 91.5A25.5 25.5 0 0 0 454.54 66V50.5h-51V66A25.5 25.5 0 0 0 429 91.5Z"></path>
+  <rect width="51" height="84" x="388.54" y="7.5" fill="#eee" rx="25.5"></rect>
+  <path fill="#cecece" d="M414 7.5a25.44 25.44 0 0 0-7.5 1.12 25.53 25.53 0 0 1 18 24.38v33a25.53 25.53 0 0 1-18 24.38 25.44 25.44 0 0 0 7.5 1.12A25.5 25.5 0 0 0 439.54 66V33A25.5 25.5 0 0 0 414 7.5Z"></path>
+  <path fill="#ff4e4e" d="M271 91.5A25.5 25.5 0 0 0 296.5 66V50.5h-51V66A25.5 25.5 0 0 0 271 91.5Z"></path>
+  <rect width="51" height="84" x="230.5" y="7.5" fill="#eee" rx="25.5"></rect>
+  <path fill="#cecece" d="M256 7.5a25.44 25.44 0 0 0-7.5 1.12 25.53 25.53 0 0 1 18 24.38v33a25.53 25.53 0 0 1-18 24.38 25.44 25.44 0 0 0 7.5 1.12A25.5 25.5 0 0 0 281.5 66V33A25.5 25.5 0 0 0 256 7.5zm-158 0a25.44 25.44 0 0 0-7.5 1.12 25.53 25.53 0 0 1 18 24.38v33a25.53 25.53 0 0 1-18 24.38A25.44 25.44 0 0 0 98 91.5 25.5 25.5 0 0 0 123.46 66V33A25.5 25.5 0 0 0 98 7.5z"></path>
+</svg>
